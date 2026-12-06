@@ -16,6 +16,10 @@ Mingyu Lee\*, Akshat Ramachandran\*, Souvik Kundu, and Tushar Krishna<br>
 Georgia Institute of Technology · Intel AI Group<br>
 \* Equal contribution
 
+<p align="center">
+  <a href="https://polestar-dllm.github.io/demo/"><img src="assets/chat-with-polestar-agent.svg" alt="Chat with Polestar agent" width="280" height="44"></a>
+</p>
+
 **[Website](https://polestar-dllm.github.io/) · [Paper](https://arxiv.org/pdf/2607.14107) · [Video](#video) · [Results](#performance) · [Quickstart](#quickstart) · [Models](#models-and-examples) · [Benchmarks](#performance-benchmarking) · [Evaluation](#evaluation) · [Method](#method-overview)**
 
 </div>
@@ -26,6 +30,7 @@ https://github.com/user-attachments/assets/5fc2c4c0-0985-4036-b8fd-8819079f94bd
 
 ## News
 
+- **December 2026:** [Chat with Polestar agent](https://polestar-dllm.github.io/demo/) is now available.
 - **October 2026:** [Project website](https://polestar-dllm.github.io/) launched with interactive demos and benchmark results.
 - **October 2026:** System implementation and [dInfer integration](integrations/dinfer/README.md) released.
 - **October 2026:** Algorithm code released for LLaDA, Dream, and LLaDA-V.
